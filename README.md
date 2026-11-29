@@ -1,3 +1,7 @@
+> **Archived.** This site now lives in [`web/`](https://github.com/Zulaa9/framewise/tree/master/web) of [Zulaa9/framewise](https://github.com/Zulaa9/framewise), together with the extension, with its full history. Deploys to framewise.zula.dev come from there.
+>
+> **Archivado.** La web vive ahora en `web/` de [Zulaa9/framewise](https://github.com/Zulaa9/framewise), junto a la extensión y con todo su historial.
+
 # Framewise — Landing Page
 
 Marketing site for **Framewise**, a Chrome/Edge extension that puts you in full control of any web video: frame-by-frame navigation, speed control, Picture-in-Picture, screenshot & clip capture, and volume amplification beyond the browser's default 100% cap.
